@@ -78,31 +78,48 @@
   <section class="section work" id="work">
     <div class="section__head reveal">
       <p class="label">Selected work</p>
-      <h2 class="section__title">One shipped,<br>three still open.</h2>
-      <p class="section__note">02 — Game development<br>02 — Websites</p>
+      <h2 class="section__title">Two shipped,<br>two still open.</h2>
+      <p class="section__note">01 — Game development<br>02 — Websites</p>
     </div>
 
     <div class="slots">
 
-      <article class="slot reveal" data-tilt tabindex="0" aria-label="Game development project slot 01, open">
+      <article class="slot slot--filled slot--shadow reveal" data-tilt tabindex="0" aria-label="Shadow Conqueror — game project 01, playable in the browser">
         <div class="slot__top">
           <span class="slot__index">01</span>
           <span class="slot__tag">Game development</span>
         </div>
 
-        <div class="slot__frame" aria-hidden="true">
-          <div class="slot__grid"></div>
-          <div class="slot__orb"></div>
-          <span class="slot__ghost">01</span>
-          <span class="slot__hint">Slot open</span>
+        <div class="slot__frame slot__frame--filled">
+          <div class="slot__browser" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="slot__glow" aria-hidden="true"></div>
+          <div class="slot__brand" aria-hidden="true">
+            <span class="slot__mark">
+              <svg viewBox="0 0 24 24" fill="none">
+                <defs>
+                  <linearGradient id="shadowMark" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#ff2020"></stop>
+                    <stop offset="1" stop-color="#8b0000"></stop>
+                  </linearGradient>
+                </defs>
+                <path d="M12 2.3 19.6 5.2v6.2c0 4.2-3.9 6.9-7.6 8.3-3.7-1.4-7.6-4.1-7.6-8.3V5.2z" stroke="url(#shadowMark)" stroke-width="1.7" stroke-linejoin="round"></path>
+                <path d="m8.6 14.9 3.4-7.4 3.4 7.4h-2L12 11.5l-1.4 3.4z" fill="url(#shadowMark)"></path>
+              </svg>
+            </span>
+            <span class="slot__wordmark">SHADOW CONQUEROR</span>
+            <span class="slot__tagline">Voxel arena · playable</span>
+          </div>
         </div>
 
         <div class="slot__body">
-          <h3 class="slot__title">Your game goes here</h3>
-          <p class="slot__text">Add the title, the engine you built it in, and what the player actually does. Two lines is plenty.</p>
+          <h3 class="slot__title">Shadow Conqueror</h3>
+          <p class="slot__text">A first-person voxel arena that runs in the browser: five small maps with their own palettes, five modes, and a full battle royale with a plane drop, loot, jeeps, a shrinking zone and seven bots.</p>
           <ul class="slot__meta">
-            <li>Engine</li><li>Your role</li><li>Year</li>
+            <li>Three.js + TypeScript</li><li>Design &amp; build</li><li>2026</li>
           </ul>
+          <a class="slot__cta" href="game/">Play the game <span aria-hidden="true">↗</span></a>
         </div>
       </article>
 

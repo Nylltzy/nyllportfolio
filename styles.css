@@ -499,6 +499,32 @@ ul { margin: 0; padding: 0; list-style: none; }
   border-color: var(--accent);
 }
 
+/* filled slot - Shadow Conqueror */
+.slot--shadow .slot__frame--filled {
+  background: radial-gradient(120% 130% at 50% 0%, #2b0808 0%, #170303 58%, #0a0404 100%);
+}
+
+.slot--shadow .slot__glow {
+  background:
+    radial-gradient(50% 60% at 40% 0%, rgba(193, 18, 31, 0.42), transparent 70%),
+    radial-gradient(46% 56% at 72% 14%, rgba(255, 32, 32, 0.24), transparent 72%);
+}
+
+.slot--shadow .slot__mark {
+  border-color: rgba(255, 32, 32, 0.36);
+  background: linear-gradient(160deg, #1d0707, #0c0202);
+}
+
+.slot--shadow .slot__wordmark {
+  font-size: clamp(20px, 2.5vw, 30px);
+  letter-spacing: 0.1em;
+  color: #ffe9e6;
+}
+
+.slot--shadow .slot__tagline {
+  color: rgba(255, 190, 182, 0.62);
+}
+
 .slot__grid {
   position: absolute;
   inset: -30%;
