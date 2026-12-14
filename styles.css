@@ -525,6 +525,32 @@ ul { margin: 0; padding: 0; list-style: none; }
   color: rgba(255, 190, 182, 0.62);
 }
 
+/* filled slot - Knight Conquest */
+.slot--knight .slot__frame--filled {
+  background: radial-gradient(120% 130% at 50% 0%, #2a1d08 0%, #170f03 58%, #0a0702 100%);
+}
+
+.slot--knight .slot__glow {
+  background:
+    radial-gradient(50% 60% at 40% 0%, rgba(214, 154, 48, 0.42), transparent 70%),
+    radial-gradient(46% 56% at 72% 14%, rgba(245, 200, 106, 0.22), transparent 72%);
+}
+
+.slot--knight .slot__mark {
+  border-color: rgba(245, 200, 106, 0.34);
+  background: linear-gradient(160deg, #1e1406, #0d0802);
+}
+
+.slot--knight .slot__wordmark {
+  font-size: clamp(17px, 2.1vw, 26px);
+  letter-spacing: 0.1em;
+  color: #fff2d8;
+}
+
+.slot--knight .slot__tagline {
+  color: rgba(245, 216, 160, 0.6);
+}
+
 .slot__grid {
   position: absolute;
   inset: -30%;

@@ -52,7 +52,7 @@
         <a href="mailto:repuntecapa1234@gmail.com">repuntecapa1234@gmail.com</a>
         <a href="tel:09924024514">0992 402 4514</a>
       </div>
-      <p class="hero__stamp">Portfolio<br>02 slots open</p>
+      <p class="hero__stamp">Portfolio<br>01 slot open</p>
     </div>
   </section>
 
@@ -78,7 +78,7 @@
   <section class="section work" id="work">
     <div class="section__head reveal">
       <p class="label">Selected work</p>
-      <h2 class="section__title">Two shipped,<br>two still open.</h2>
+      <h2 class="section__title">Three shipped,<br>one still open.</h2>
       <p class="section__note">01 — Game development<br>02 — Websites</p>
     </div>
 
@@ -123,25 +123,42 @@
         </div>
       </article>
 
-      <article class="slot reveal" data-tilt tabindex="0" aria-label="Game development project slot 02, open">
+      <article class="slot slot--filled slot--knight reveal" data-tilt tabindex="0" aria-label="Knight Conquest — game project 02, playable in the browser">
         <div class="slot__top">
           <span class="slot__index">02</span>
           <span class="slot__tag">Game development</span>
         </div>
 
-        <div class="slot__frame" aria-hidden="true">
-          <div class="slot__grid"></div>
-          <div class="slot__orb slot__orb--alt"></div>
-          <span class="slot__ghost">02</span>
-          <span class="slot__hint">Slot open</span>
+        <div class="slot__frame slot__frame--filled">
+          <div class="slot__browser" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="slot__glow" aria-hidden="true"></div>
+          <div class="slot__brand" aria-hidden="true">
+            <span class="slot__mark">
+              <svg viewBox="0 0 24 24" fill="none">
+                <defs>
+                  <linearGradient id="knightMark" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#f5c86a"></stop>
+                    <stop offset="1" stop-color="#a4701b"></stop>
+                  </linearGradient>
+                </defs>
+                <path d="M12 2.6 18.8 5.2v6.1c0 4.1-3.6 6.7-6.8 8-3.2-1.3-6.8-3.9-6.8-8V5.2z" stroke="url(#knightMark)" stroke-width="1.7" stroke-linejoin="round"></path>
+                <path d="M12 6.8v8.2M9.1 9.5h5.8M12 15l-1.5 2.1M12 15l1.5 2.1" stroke="url(#knightMark)" stroke-width="1.6" stroke-linecap="round"></path>
+              </svg>
+            </span>
+            <span class="slot__wordmark">KNIGHT CONQUEST</span>
+            <span class="slot__tagline">Beat-'em-up &middot; playable</span>
+          </div>
         </div>
 
         <div class="slot__body">
-          <h3 class="slot__title">Your second game</h3>
-          <p class="slot__text">A jam build, a prototype, a level design — drop the one that shows how you think about play.</p>
+          <h3 class="slot__title">Knight Conquest</h3>
+          <p class="slot__text">A hand-drawn 2.5D beat-'em-up that runs in the browser: seven castle stages with a boss at every gate, juggling combos, elemental magic, four-player co-op with bot allies, an arena and a daily gauntlet.</p>
           <ul class="slot__meta">
-            <li>Engine</li><li>Your role</li><li>Year</li>
+            <li>React + Canvas</li><li>Design &amp; build</li><li>2026</li>
           </ul>
+          <a class="slot__cta" href="knightfall/">Play the game <span aria-hidden="true">&#8599;</span></a>
         </div>
       </article>
 
