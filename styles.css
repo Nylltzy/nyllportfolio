@@ -341,12 +341,15 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 
 /* note under the grid — same label type as "My work" */
-.work__note {
-  margin: clamp(40px, 5vw, 64px) 0 0;
+.work__foot {
+  margin-top: clamp(40px, 5vw, 64px);
   padding-top: clamp(20px, 2.4vw, 28px);
   border-top: var(--rule);
-  max-width: 78ch;
-  line-height: 2.2;
+}
+
+.work__note {
+  max-width: 76ch;
+  line-height: 2.1;
 }
 
 .slot {
