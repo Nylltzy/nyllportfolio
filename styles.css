@@ -550,6 +550,31 @@ ul { margin: 0; padding: 0; list-style: none; }
 .slot--knight .slot__tagline {
   color: rgba(245, 216, 160, 0.6);
 }
+/* filled slot - LaravelAmaia */
+.slot--amaia .slot__frame--filled {
+  background: radial-gradient(120% 130% at 50% 0%, #0b2a1b 0%, #061a10 58%, #030b07 100%);
+}
+
+.slot--amaia .slot__glow {
+  background:
+    radial-gradient(50% 60% at 40% 0%, rgba(47, 158, 110, 0.42), transparent 70%),
+    radial-gradient(46% 56% at 72% 14%, rgba(155, 225, 93, 0.22), transparent 72%);
+}
+
+.slot--amaia .slot__mark {
+  border-color: rgba(155, 225, 93, 0.34);
+  background: linear-gradient(160deg, #08200f, #040f08);
+}
+
+.slot--amaia .slot__wordmark {
+  font-size: clamp(24px, 3.2vw, 38px);
+  letter-spacing: 0.12em;
+  color: #e9fff0;
+}
+
+.slot--amaia .slot__tagline {
+  color: rgba(180, 240, 200, 0.62);
+}
 
 .slot__grid {
   position: absolute;
