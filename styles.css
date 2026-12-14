@@ -349,6 +349,8 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 .work__note-inner {
   max-width: 68ch;
+  margin-inline: auto;
+  text-align: center;
   font-size: clamp(14px, 1.05vw, 16px);
   font-weight: 700;
   line-height: 1.75;
