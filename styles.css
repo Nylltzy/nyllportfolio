@@ -340,6 +340,15 @@ ul { margin: 0; padding: 0; list-style: none; }
   padding-top: clamp(24px, 3vw, 40px);
 }
 
+/* note under the grid — same label type as "My work" */
+.work__note {
+  margin: clamp(40px, 5vw, 64px) 0 0;
+  padding-top: clamp(20px, 2.4vw, 28px);
+  border-top: var(--rule);
+  max-width: 78ch;
+  line-height: 2.2;
+}
+
 .slot {
   position: relative;
   display: flex;
